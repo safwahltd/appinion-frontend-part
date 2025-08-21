@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --clr-primary: #322e7e;
+  --clr-secondary: #e86225;
+  --clr-stroke: #efeef8;
+  --clr-body: #333333;
+  --clr-grey: #a0a0a0;
+  --clr-gold: #ffbf47;
+  --clr-success: #3bad49;
+  --b1: 100% 0 0;
+  --b3: 92.4169% 0.00108 197.137559;
+}
+html {
+  scroll-behavior: smooth;
+}
+@layer base {
+  ._red {
+    border: 1px solid red;
+  }
+  body .app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    /* @apply font-inter; */
+    @apply text-base;
+    @apply text-body;
+    @apply font-normal;
+
+    background-color: #fbfbff;
+    /* background-color: #ebebeb; */
+  }
+
+  footer {
+    margin-top: auto;
+  }
+
+  [class*="marquee"] {
+    -webkit-font-smoothing: subpixel-antialiased;
+    -webkit-transform: translateZ(0) scale(1, 1);
+    transform: translateZ(0) scale(1, 1);
+  }
+}
+
+.nuxt-icon svg {
+  margin-bottom: 0px !important;
+}
+
+.swiper-pagination-bullet {
+  background-color: white !important;
+  border: 1px solid #322e7e !important;
+}
+.swiper-pagination-bullet-active {
+  background-color: #322e7e !important;
+}
+
+.max-lines-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.max-lines-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.max-lines-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.max-lines-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container-lg {
+  @apply sm:max-w-[600px] md:max-w-[600px] lg:max-w-[1320px];
+  @apply px-[1rem] lg:px-[2rem];
+}
+
+/* .container { */
+/* border: 1px solid red; */
+/* } */
+
+table tr {
+  border: none;
+}
+table tbody tr:nth-of-type(2n) {
+  background-color: #ebeaf2;
+}
+
+select,
+.select {
+  background: url("data:image/svg+xml,<svg height='10px' width='10px' viewBox='0 0 16 16' fill='%23000000' xmlns='http://www.w3.org/2000/svg'><path d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/></svg>")
+    no-repeat;
+  background-position: calc(100% - 0.75rem) center !important;
+  -moz-appearance: none !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  padding-right: 2rem !important;
+}
+
+.select {
+  font-size: 0.8125rem;
+}
+.rich-text {
+  overflow-wrap: break-word;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold;
+    @apply mb-4;
+  }
+  p {
+    @apply mb-4;
+  }
+  h1 {
+    @apply text-2xl;
+  }
+  h2 {
+    @apply text-xl;
+  }
+  h3 {
+    @apply text-lg;
+  }
+  h4 {
+    @apply text-base;
+  }
+  h5 {
+    @apply text-sm;
+  }
+  h6 {
+    @apply text-xs;
+  }
+  a {
+    @apply underline;
+  }
+  .text-tiny {
+    font-size: 0.7em;
+  }
+  .text-small {
+    font-size: 0.85em;
+  }
+  .text-big {
+    font-size: 1.4em;
+  }
+  .text-huge {
+    font-size: 1.8em;
+  }
+  table {
+    @apply table;
+    @apply my-4;
+  }
+  table td {
+    border: 1px solid black;
+  }
+}
+
+.rich-text ul {
+  list-style: disc;
+  @apply px-4;
+}
+
+.rich-text ol {
+  list-style: number;
+  @apply px-4;
+}
+
+.vue-slider-process,
+.vue-slider-dot-tooltip-inner {
+  background-color: var(--clr-success) !important;
+  border-color: var(--clr-success) !important;
+}
+.vue-slider-dot-tooltip-inner {
+  border-color: var(--clr-success) !important;
+}
+
+/* Custom scrollbar styles */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 2px; /* Width of the scrollbar */
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Background of the scrollbar track */
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #888; /* Color of the scrollbar thumb */
+  border-radius: 2px; /* Rounded corners for the scrollbar thumb */
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Color of the scrollbar thumb on hover */
+}
+
+.rotate-x-180 {
+  transform: rotateX(180deg);
+}
+
+.social-share-button {
+  padding: 0;
+}
+
+.tooltip {
+  --tooltip-color: var(--clr-primary);
+  --tooltip-text-color: #fff;
+}
+
+.customize-table {
+  --easy-table-header-font-size: 16px;
+  --easy-table-header-font-color: #fff;
+  --easy-table-header-background-color: var(--clr-primary);
+  --easy-table-header-item-padding: 12px 16px;
+
+  --easy-table-body-row-font-size: 14px;
+  --easy-table-body-even-row-background-color: #ebeaf2;
+  --easy-table-footer-font-size: 14px;
+  --easy-table-body-item-padding: 12px 16px;
+}
